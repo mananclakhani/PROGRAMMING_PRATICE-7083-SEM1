@@ -1,0 +1,17 @@
+#include<stdio.h> 
+int main(void) 
+{ 
+    int a,b,c,sum,avg; 
+     
+    printf("Enter a number:"); 
+    scanf("%d",&a); 
+    printf("Enter another number:"); 
+    scanf("%d",&b); 
+    printf("Enter another number:"); 
+    scanf("%d",&c); 
+    sum=a+b+c; 
+    avg=sum/3; 
+    printf("Average is %d",avg); 
+     
+    return 0;
+}
