@@ -1,14 +1,11 @@
 #include<stdio.h> 
-int main(void) 
+int pal(int n) 
 { 
-    int i; 
-     
- 
-    for(i=200;i>=180;i=i-2) 
+    int t=n,r=0; 
+    while(n>0) 
     { 
-        printf("%d ",i); 
+        r=r*10+n%10; 
+        n=n/10; 
     } 
- 
-     
-    return 0;
+    return t==r; 
 }

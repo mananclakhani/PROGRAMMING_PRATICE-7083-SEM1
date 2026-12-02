@@ -1,14 +1,12 @@
 #include<stdio.h> 
-int main(void) 
+int arm(int n) 
 { 
-    int i,j; 
-     
- 
-    for(i=1,j=10;i<=10;i++,j--) 
+    int t=n,r,s=0; 
+    while(n>0) 
     { 
-        printf("%d %d ",i,j); 
+        r=n%10; 
+        s=s+r*r*r; 
+        n=n/10; 
     } 
- 
-     
-    return 0;
+    return t==s; 
 }

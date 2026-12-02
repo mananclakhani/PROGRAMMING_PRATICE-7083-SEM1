@@ -1,13 +1,5 @@
-#include <stdio.h> 
- 
-int main() 
+#include<stdio.h> 
+int add(int a,int b) 
 { 
-    int i; 
- 
-    for(i = 1; i <= 10; i++) 
-    { 
-        printf("%d ", i); 
-    } 
- 
-    return 0; 
+    return a+b; 
 }

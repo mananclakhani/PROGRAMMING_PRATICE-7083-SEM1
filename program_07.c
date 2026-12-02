@@ -1,17 +1,19 @@
 #include<stdio.h> 
 int main(void) 
 { 
-    int i,n; 
+    int n,i,c=0; 
      
- 
-    printf("Enter a number: "); 
+    printf("Enter number: "); 
     scanf("%d",&n); 
- 
-    for(i=1;i<=10;i++) 
+    for(i=1;i<=n;i++) 
     { 
-        printf("%d x %d = %d\n",n,i,n*i); 
+        if(n%i==0) 
+            c++; 
     } 
- 
+    if(c==2) 
+        printf("Prime Number"); 
+    else 
+        printf("Not Prime Number"); 
      
     return 0;
 }

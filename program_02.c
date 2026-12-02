@@ -1,13 +1,9 @@
-#include <stdio.h> 
- 
-int main() 
+#include<stdio.h> 
+long int fact(int n) 
 { 
     int i; 
- 
-    for(i = 2; i <= 20; i = i + 2) 
-    { 
-        printf("%d ", i); 
-    } 
- 
-    return 0; 
+    long int f=1; 
+    for(i=1;i<=n;i++) 
+        f=f*i; 
+    return f; 
 }

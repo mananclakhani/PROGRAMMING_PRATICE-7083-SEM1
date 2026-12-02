@@ -1,14 +1,11 @@
 #include<stdio.h> 
-int main(void) 
+int sum(int n) 
 { 
-    int i; 
-     
- 
-    for(i=100;i>=90;i--) 
+    int s=0; 
+    while(n>0) 
     { 
-        printf("%d ",i); 
+        s=s+n%10; 
+        n=n/10; 
     } 
- 
-     
-    return 0;
+    return s; 
 }

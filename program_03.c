@@ -1,17 +1,11 @@
 #include<stdio.h> 
-int main(void) 
+int rev(int n) 
 { 
-    int i,n; 
-     
- 
-    printf("Enter N: "); 
-    scanf("%d",&n); 
- 
-    for(i=1;i<=n;i=i+2) 
+    int r=0; 
+    while(n>0) 
     { 
-        printf("%d ",i); 
+        r=r*10+n%10; 
+        n=n/10; 
     } 
- 
-     
-    return 0;
+    return r; 
 }
